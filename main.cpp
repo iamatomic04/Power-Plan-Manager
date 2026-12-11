@@ -1,4 +1,4 @@
-// FPS Boost Toolkit - Windows console tool: high-performance power plans + temp cleanup.
+// Power Plan Manager - Windows console tool: high-performance power plans + temp cleanup.
 // Build: see README.md (needs C++17).
 
 #define _CRT_SECURE_NO_WARNINGS  // MSVC: allow std::getenv
@@ -32,8 +32,8 @@ const std::string GUID_ULTIMATE = "e9a42b02-d5df-448d-aa00-03f14749eb61";
 
 // Names of the copies this tool creates when a built-in plan is missing.
 // We pick the name ourselves (Windows' own plan names are localized), so we can find the copy later.
-const std::string NAME_HIGH = "FPS Boost - High Performance";
-const std::string NAME_ULTIMATE = "FPS Boost - Ultimate Performance";
+const std::string NAME_HIGH = "Power Plan Manager - High Performance";
+const std::string NAME_ULTIMATE = "Power Plan Manager - Ultimate Performance";
 
 // ---------- helpers ----------
 
@@ -159,7 +159,7 @@ void cleanWindowsTemp() {
 
 void displayMenu() {
     std::cout << "========================================" << std::endl;
-    std::cout << "           FPS BOOST TOOLKIT            " << std::endl;
+    std::cout << "          POWER PLAN MANAGER            " << std::endl;
     std::cout << "========================================" << std::endl;
     std::cout << " 1. Show current power plan" << std::endl;
     std::cout << " 2. High Performance power plan" << std::endl;
@@ -195,7 +195,7 @@ int main() {
         case 5: cleanUserTemp(); break;
         case 6: cleanWindowsTemp(); break;
         case 0:
-            std::cout << "Exiting FPS Boost Toolkit. Goodbye!" << std::endl;
+            std::cout << "Exiting Power Plan Manager. Goodbye!" << std::endl;
             return 0;
         default:
             std::cout << "[-] Invalid option!" << std::endl;
